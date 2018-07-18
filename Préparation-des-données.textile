@@ -1,0 +1,17 @@
+Name: G_full
+Type: Graph
+Number of nodes: 5689498
+Number of edges: 14067887
+Average degree:   4.9452
+
+Name: G_isinDict
+Type: Graph
+Number of nodes: 100199
+Number of edges: 981920
+Average degree:  19.5994
+
+Name: G_isNOTinDict
+Type: Graph
+Number of nodes: 139584
+Number of edges: 1379904
+Average degree:  19.7717
